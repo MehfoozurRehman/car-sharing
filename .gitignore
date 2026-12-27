@@ -20,5 +20,5 @@ expo-env.d.ts
 # @end expo-cli
 .gitignore
 
+.env*
 !.env.example
-config.bat
